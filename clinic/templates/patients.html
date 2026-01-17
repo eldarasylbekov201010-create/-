@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block title %}Пациенты{% endblock %}
+
+{% block content %}
+<h1>🧑‍🤝‍🧑 Пациенты</h1>
+
+<div class="card">
+    <table width="100%">
+        <tr>
+            <th>Имя</th>
+            <th>Телефон</th>
+            <th>Дата рождения</th>
+        </tr>
+        {% for patient in patients %}
+        <tr>
+            <td>{{ patient.full_name }}</td>
+            <td>{{ patient.phone }}</td>
+            <td>{{ patient.birth_date }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+{% endblock %}
